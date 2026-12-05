@@ -180,7 +180,7 @@ const de = {
       email: string;
       phone: string;
     }) =>
-      `Hallo! Ich möchte folgendes Paket bestellen:
+      `Hallo! Ich habe meine Bestellung bereits aufgegeben. Können Sie mir den Zahlungslink schicken?
 
 ` +
       `Paket: ${o.plan}

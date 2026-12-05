@@ -184,11 +184,7 @@ export default function CheckoutModal({
           email: payload.email,
           phone: fullPhone,
         });
-        window.open(
-          `https://wa.me/${waDigits}?text=${encodeURIComponent(msg)}`,
-          "_blank",
-          "noopener"
-        );
+        window.location.href = `https://wa.me/${waDigits}?text=${encodeURIComponent(msg)}`;
       } else {
         const active = PAYMENT_METHODS.find((m) => m.id === method);
         const url = new URL(active?.checkoutUrl || PAYMENT_CHECKOUT_URL);

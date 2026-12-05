@@ -178,7 +178,7 @@ const tr: Dictionary = {
       email: string;
       phone: string;
     }) =>
-      `Merhaba! Aşağıdaki paketi sipariş etmek istiyorum:
+      `Merhaba! Siparişimi verdim. Ödeme linkini gönderebilir misiniz?
 
 ` +
       `Paket: ${o.plan}

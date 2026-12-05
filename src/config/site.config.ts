@@ -23,8 +23,8 @@ export const DOMAIN = "germany-iptv.online";
 export const SITE_URL = `https://${DOMAIN}`;
 
 export const SUPPORT_EMAIL = "xyz905391@gmail.com";
-export const PHONE_NUMBER = "+1 (661) 541-3954";
-export const WHATSAPP_NUMBER = "+1 (661) 541-3954";
+export const PHONE_NUMBER = "+44 7412 820613";
+export const WHATSAPP_NUMBER = "+44 7412 820613";
 
 export const CURRENCY = "USD";
 export const CURRENCY_SYMBOL = "$";
